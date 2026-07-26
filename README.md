@@ -10,4 +10,4 @@ Building AI-integrated web applications, with a current focus on strengthening c
 
 **Achievements:** 3x Hackathon Winner · 2x National Finalist · 1x International Finalist
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/ashish-kumar-jha-43887726b/) · [Portfolio](https://port-folio-gold-omega-42.vercel.app/) · [Email](ashish863863@gmail.com)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/ashish-kumar-jha-43887726b/) · [Portfolio](https://ashishkumarjha.engineer) · [Email](ashish863863@gmail.com)
